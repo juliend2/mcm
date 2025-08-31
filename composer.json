@@ -1,0 +1,22 @@
+{
+    "name": "julien/mcm",
+    "description": "Minimalist Content Manager",
+    "require": {
+        "nikic/fast-route": "^1.3"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^12.3"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Julien\\Mcm\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Julien Desrosiers",
+            "email": "julien@desrosiers.org"
+        }
+    ]
+}
