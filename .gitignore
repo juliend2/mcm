@@ -3,3 +3,8 @@
 
 # Logs:
 tests-functional/logs/
+
+# Tests:
+tests-functional/vendor/lmc/steward/src/.phpunit.result.cache
+vendor/bin/.phpunit.result.cache
+
